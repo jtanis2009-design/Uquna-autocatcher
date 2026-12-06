@@ -22,5 +22,6 @@ Both copies keep their own save unless they're on the same website.
 | `data.js` | Roster made from Story-Oc `data/universe.json` |
 | `sprites/` | Character sprites from Story-Oc |
 | `sync-to-uquna.sh` | Copies the game into a life-hub-JT checkout |
+| `ROADMAP.md` | The living roadmap: what shipped, what is next |
 
 Uquna also shows a Wilds card on the Today screen and a Wilds app tile; those live in life-hub-JT's `index.html`.
