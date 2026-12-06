@@ -30,7 +30,7 @@ Status: ✅ shipped · 🔨 in progress · ⬜ planned
 
 | Status | Feature | What it does | Effort / shipped |
 | --- | --- | --- | --- |
-| ⬜ | The Experimental Ringer gauntlet | A roguelike climb: one creature reset to Lv 5, pick 1 of 3 boons each floor, plus a same-seed daily run | L |
+| ✅ | The Experimental Ringer gauntlet | A roguelike climb with one creature at fixed strength (bond stars and Ascension help a bit): HP carries over, pick 1 of 3 boons after every floor, a boss every 5th floor, milestones at floors 10/20/30, and a daily run with the same opponents and boons for everyone (one try, ×2 rewards) | v5 · 2026-12-06 |
 | ✅ | Ascension | Every duplicate leaves essence; spend essence, coins and a level requirement to reach Ascended I, II and III (+15% power each), shown with ✨ on the card | v4 · 2026-12-06 |
 | ⬜ | Re-containment (optional prestige) | Reset level and worlds, keep the Registry, gain a permanent multiplier; only if play after level 81 still stalls | L |
 | ✅ | Seasonal festivals: Frostbreach (December 1 – January 6) | The worlds freeze over: snow on the strip, wins drop frost shards, 25 advent doors (missed ones can still be opened), about 1 in 30 catches is Frostbitten, and a shard exchange (cells, berries, a 24h cold snap with ×2 Breach, Frostbite a creature, the Winter Warden title). More festivals can be added to the same system | v4 · 2026-12-06 |
@@ -45,6 +45,7 @@ Status: ✅ shipped · 🔨 in progress · ⬜ planned
 
 ## Changelog
 
+- **v5 · 2026-12-06**: The Experimental Ringer (roguelike climb with 10 boons and a daily run).
 - **v4 · 2026-12-06**: Frostbreach festival, Ascension, in-app alerts and app badge. Collection filters for Frost and Ascended.
 - **v3 · 2026-12-06**: Field focus, Recon Sweeps, Incident Reports, check-in calendar, Wardens and Clearance Levels, Containment Breach days. Worlds now open with level **and** the previous world's Warden; worlds you'd already passed count as cleared.
 - **v2 · 2026-12-06**: Taskbar-style strip with a squad of 4, type affinity, bond stars, Breach variants, Containment Registry, new away report and Today card.
