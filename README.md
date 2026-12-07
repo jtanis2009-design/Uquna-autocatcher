@@ -20,6 +20,7 @@ Both copies keep their own save unless they're on the same website.
 | `lib/wilds.js` | The roaming simulation (same file as Uquna's `lib/wilds.js`) |
 | `lib/kit.js`, `lib/kit.css` | Copies of Uquna's shared look and helpers |
 | `data.js` | Roster made from Story-Oc `data/universe.json` |
+| `lore.js` | Containment files and world stories (loaded only when you open one) |
 | `sprites/` | Character sprites from Story-Oc |
 | `sync-to-uquna.sh` | Copies the game into a life-hub-JT checkout |
 | `ROADMAP.md` | The living roadmap: what shipped, what is next |

@@ -32,9 +32,21 @@ Status: ✅ shipped · 🔨 in progress · ⬜ planned
 | --- | --- | --- | --- |
 | ✅ | The Experimental Ringer gauntlet | A roguelike climb with one creature at fixed strength (bond stars and Ascension help a bit): HP carries over, pick 1 of 3 boons after every floor, a boss every 5th floor, milestones at floors 10/20/30, and a daily run with the same opponents and boons for everyone (one try, ×2 rewards) | v4 · 2026-12-06 |
 | ✅ | Ascension | Every duplicate leaves essence; spend essence, coins and a level requirement to reach Ascended I, II and III (+15% power each), shown with ✨ on the card | v4 · 2026-12-06 |
-| ⬜ | Re-containment (optional prestige) | Reset level and worlds, keep the Registry, gain a permanent multiplier; only if play after level 81 still stalls | L |
+| ✅ | Re-containment (optional prestige) | Once the last world is open and Uquna is level 81, send Uquna back to the start: level and worlds reset, you keep 10% of coins, the whole Registry and every creature, and earn a Containment Seal (+25% XP, +10% coins, +5% power each, forever) | v5 · 2026-12-07 |
 | ✅ | Seasonal festivals: Frostbreach (December 1 – January 6) | The worlds freeze over: snow on the strip, wins drop frost shards, 25 advent doors (missed ones can still be opened), about 1 in 30 catches is Frostbitten, and a shard exchange (cells, berries, a 24h cold snap with ×2 Breach, Frostbite a creature, the Winter Warden title). More festivals can be added to the same system | v4 · 2026-12-06 |
 | ✅ | In-app alerts and app badge | Optional notifications for Rare, Legendary, Breach and Frostbitten catches and Wardens while Uquna is open in the background, plus an app-icon count of new big catches where supported | v4 · 2026-12-06 |
+
+## v5: squad, story and Tallgrass extras
+
+| Status | Feature | What it does | Shipped |
+| --- | --- | --- | --- |
+| ✅ | Squad abilities + leader | Every creature brings its FAL-125 skill as a squad ability (power, XP, coins, catch, guard, rest, Warden or Breach); slot 1 leads and doubles its own; Uquna's Monochrome Hell always applies | v5 · 2026-12-07 |
+| ✅ | Containment files | Tap a creature for its full file: identity, skills, passive and containment notes from the FAL-125 archive | v5 · 2026-12-07 |
+| ✅ | World stories | The FAL-125 saga chapter for each world, unlocked in the Registry when you beat its Warden | v5 · 2026-12-07 |
+| ✅ | Buddy | Pick one creature to walk beside Uquna; it earns hearts (check-ins, tasks, wins), climbs Good → Great → Ultra → Best Buddy and sometimes finds coins, cells, berries or a copy of itself | v5 · 2026-12-07 |
+| ✅ | Rush | From Clearance 1: up to 2 charges (1 per 45 min) that play 25 encounters right now | v5 · 2026-12-07 |
+| ⬜ | Tiered achievements | Bronze/silver/gold steps for fights won, Wardens, Breaches and sweeps | M |
+| ⬜ | Catch list | Mark creatures you want; the squad tries harder to catch them | S |
 
 ## Needs a server (not planned yet)
 
@@ -45,6 +57,7 @@ Status: ✅ shipped · 🔨 in progress · ⬜ planned
 
 ## Changelog
 
+- **v5 · 2026-12-07**: Re-containment with Containment Seals, squad abilities with a leader slot, containment files and world stories from the FAL-125 archive, Buddy, Rush.
 - **v4 · 2026-12-06**: The Experimental Ringer (roguelike climb with 10 boons and a daily run), Frostbreach festival, Ascension, in-app alerts and app badge. Collection filters for Frost and Ascended.
 - **v3 · 2026-12-06**: Field focus, Recon Sweeps, Incident Reports, check-in calendar, Wardens and Clearance Levels, Containment Breach days. Worlds now open with level **and** the previous world's Warden; worlds you'd already passed count as cleared.
 - **v2 · 2026-12-06**: Taskbar-style strip with a squad of 4, type affinity, bond stars, Breach variants, Containment Registry, new away report and Today card.
